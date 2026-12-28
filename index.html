@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spotify Timestamp Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🎵 Spotify Timestamp Dashboard</h1>
+      <p>Spill av låter fra et bestemt sted i sangen. Krever Spotify Premium og aktiv enhet.</p>
+    </header>
+
+    <div id="auth-section">
+      <button id="login-btn" class="btn primary">Logg inn med Spotify</button>
+      <p id="status">Ikke innlogget</p>
+    </div>
+
+    <div id="dashboard" class="hidden">
+      <h2>Velg en knapp for å spille</h2>
+      <div id="buttons-grid" class="grid"></div>
+      <p class="hint">Tips: Ha Spotify-appen åpen på telefon eller PC. Rediger knapper i <code>app.js</code>.</p>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,89 @@
+:root {
+  --bg: #121212;
+  --card: #1e1e1e;
+  --text: #ffffff;
+  --green: #1db954;
+  --green-hover: #1ed760;
+  --muted: #b3b3b3;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+h1 { font-size: 2rem; margin-bottom: 8px; }
+header p { color: var(--muted); }
+
+#auth-section, #dashboard {
+  background: var(--card);
+  border-radius: 12px;
+  padding: 24px;
+  text-align: center;
+}
+
+.btn {
+  background: var(--green);
+  color: black;
+  border: none;
+  padding: 14px 28px;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.btn:hover { background: var(--green-hover); }
+.btn:disabled { opacity: 0.5; cursor: not-allowed; }
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.track-btn {
+  background: #282828;
+  color: white;
+  border: none;
+  padding: 20px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.1s, background 0.2s;
+  font-size: 1rem;
+}
+
+.track-btn:hover {
+  background: #333;
+  transform: scale(1.03);
+}
+
+.track-btn .label { font-weight: 600; display: block; margin-bottom: 4px; }
+.track-btn .pos { font-size: 0.85rem; color: var(--muted); }
+
+.hidden { display: none; }
+
+.hint {
+  margin-top: 24px;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+#status { margin-top: 12px; color: var(--muted); }
