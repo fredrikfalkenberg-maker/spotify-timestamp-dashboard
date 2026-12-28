@@ -1,7 +1,7 @@
 // ============================================================
 // KONFIGURASJON - REDIGER HER
 // ============================================================
-const CLIENT_ID = 'DIN_CLIENT_ID_HER'; // Fra Spotify Developer Dashboard
+const CLIENT_ID = '661ac5b7054b45f3a542edff27d3aec4'; // Fra Spotify Developer Dashboard
 const REDIRECT_URI = window.location.origin + window.location.pathname; // Automatisk for GitHub Pages / lokal
 
 // 10 knapper. Endre label, trackUri og positionSeconds.
